@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Иван Фесенко: холодная точность бильярда и характер победителя</title>
+  <meta name="description" content="Большой журнальный репортаж об Иване Фесенко: русская пирамида, пул и снукер. Турниры, дисциплина, плей-офф и победные истории." />
+  <style>
+    :root{
+      --bg:#0a0d12;
+      --paper:#0f1522;
+      --panel:#111a2b;
+      --text:#e9eefb;
+      --muted:#aab5cd;
+      --accent:#7dd3fc;
+      --accent2:#c4b5fd;
+      --line:rgba(255,255,255,.11);
+      --shadow: 0 16px 44px rgba(0,0,0,.45);
+      --radius:22px;
+      --radius2:18px;
+      --max:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      background:
+        radial-gradient(1200px 700px at 12% 5%, rgba(125,211,252,.12), transparent 60%),
+        radial-gradient(900px 560px at 88% 12%, rgba(196,181,253,.10), transparent 58%),
+        radial-gradient(900px 560px at 50% 95%, rgba(34,211,238,.07), transparent 55%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.7;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max);margin:0 auto;padding:28px 18px 74px}
+    .topbar{
+      display:flex;align-items:center;justify-content:space-between;
+      padding:10px 2px 18px;
+      color:var(--muted);
+      font-size:12px;
+      letter-spacing:.16em;
+      text-transform:uppercase;
+      user-select:none;
+    }
+    .brand{
+      display:flex;align-items:center;gap:10px;
+    }
+    .brand .mark{
+      width:12px;height:12px;border-radius:50%;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+      box-shadow:0 0 0 7px rgba(125,211,252,.10);
+    }
+    .issue{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+    .chip{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:6px 10px;border:1px solid var(--line);
+      border-radius:999px;background:rgba(255,255,255,.04);
+    }
+
+    header.hero{
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      background:linear-gradient(180deg, rgba(17,26,43,.78), rgba(15,21,34,.58));
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+    .heroGrid{
+      display:grid;
+      grid-template-columns: 1.18fr .82fr;
+      gap:22px;
+      padding:22px;
+    }
+    .kicker{
+      color:var(--muted);
+      font-size:12px;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+      margin:0 0 10px;
+    }
+    h1{
+      margin:0 0 10px;
+      font-size:44px;
+      line-height:1.08;
+      letter-spacing:-.03em;
+    }
+    .dek{
+      margin:0 0 14px;
+      color:var(--muted);
+      font-size:18px;
+      max-width:70ch;
+    }
+    .byline{
+      display:flex;flex-wrap:wrap;gap:10px;
+      color:var(--muted);
+      font-size:14px;
+    }
+    .panel{
+      border:1px solid var(--line);
+      border-radius:var(--radius2);
+      background:rgba(255,255,255,.04);
+      padding:16px;
+    }
+    .panel h3{
+      margin:0 0 8px;
+      font-size:13px;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+      color:var(--muted);
+    }
+    .panel ul{margin:0;padding-left:18px}
+    .panel li{margin:7px 0;color:var(--text)}
+
+    main{
+      margin-top:18px;
+      display:grid;
+      grid-template-columns: 1fr 340px;
+      gap:18px;
+      align-items:start;
+    }
+    article{
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      background:linear-gradient(180deg, rgba(17,26,43,.62), rgba(15,21,34,.48));
+      box-shadow:var(--shadow);
+      padding:22px;
+    }
+    article .lead{
+      font-size:19px;
+      color:var(--text);
+      margin:0 0 16px;
+    }
+    .dropcap:first-letter{
+      float:left;
+      font-size:58px;
+      line-height:.88;
+      padding-right:10px;
+      margin-top:5px;
+      font-weight:800;
+      color:var(--accent);
+    }
+    h2{
+      margin:26px 0 10px;
+      font-size:22px;
+      letter-spacing:-.01em;
+    }
+    p{margin:10px 0}
+    figure{
+      margin:18px 0;
+      border:1px solid var(--line);
+      border-radius:var(--radius2);
+      overflow:hidden;
+      background:rgba(0,0,0,.22);
+    }
+    figure img{display:block;width:100%;height:auto}
+    figcaption{
+      padding:10px 12px;
+      font-size:13px;
+      color:var(--muted);
+      border-top:1px solid var(--line);
+      background:rgba(255,255,255,.02);
+    }
+    .twoCol{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    blockquote{
+      margin:18px 0;
+      padding:14px 16px;
+      border-left:4px solid var(--accent);
+      border-radius:14px;
+      background:rgba(125,211,252,.06);
+      color:var(--text);
+    }
+    blockquote p{margin:0}
+    hr{border:none;border-top:1px solid var(--line);margin:20px 0}
+
+    aside{
+      display:flex;flex-direction:column;gap:18px;
+      position:sticky;top:16px;
+    }
+    .side{
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      background:linear-gradient(180deg, rgba(17,26,43,.58), rgba(15,21,34,.45));
+      box-shadow:var(--shadow);
+      padding:18px;
+    }
+    .side h3{
+      margin:0 0 10px;
+      font-size:13px;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+      color:var(--muted);
+    }
+    .kv{
+      padding:10px 12px;
+      border:1px solid var(--line);
+      border-radius:16px;
+      background:rgba(255,255,255,.04);
+      margin:10px 0;
+    }
+    .kv .k{font-size:12px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+    .kv .v{margin-top:4px;font-size:15px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px}
+    .tag{
+      padding:6px 10px;border:1px solid var(--line);
+      border-radius:999px;background:rgba(255,255,255,.04);
+      font-size:13px;color:var(--muted);
+    }
+    .note{
+      font-size:13px;color:var(--muted);
+      margin:0;
+    }
+    .credits{
+      margin-top:12px;
+      color:var(--muted);
+      font-size:13px;
+    }
+    @media (max-width: 1020px){
+      .heroGrid{grid-template-columns:1fr}
+      main{grid-template-columns:1fr}
+      aside{position:static}
+      h1{font-size:36px}
+      .twoCol{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand"><span class="mark"></span><span>Sport Illustrated • Special</span></div>
+      <div class="issue">
+        <span class="chip">Репортаж</span>
+        <span class="chip">Бильярд</span>
+        <span class="chip">Пирамида • Пул • Снукер</span>
+      </div>
+    </div>
+
+    <header class="hero">
+      <div class="heroGrid">
+        <div>
+          <p class="kicker">Большая история • Турниры и характер</p>
+          <h1>Иван Фесенко: холодная точность бильярда и характер победителя</h1>
+          <p class="dek">
+            В бильярде важен не только удар. Важнее — пауза перед ним: расчёт, выбор линии и способность сохранять ясную голову,
+            когда на кону выход в плей‑офф и репутация на турнирной сцене.
+          </p>
+          <div class="byline">
+            <span class="chip">Текст: редакция</span>
+            <span class="chip">Фото: архив турниров</span>
+            <span class="chip">Формат: журнальный лонгрид</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Сюжет номера</h3>
+          <ul>
+            <li>Как игрок держит форму в разных дисциплинах</li>
+            <li>Турнирная психология и режим подготовки</li>
+            <li>Плей‑офф и победы, зафиксированные в кадре</li>
+            <li>Медиа‑эпизоды: ТВ‑стол и интервью</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <article>
+        <p class="lead dropcap">
+          В бильярде есть тишина, которая весит больше, чем звук падения шара в лузу. В эти секунды игрок видит не один удар,
+          а последовательность: где окажется биток, как откроется серия, какой риск оправдан, а какой — разрушит темп.
+          Именно в этой «паузе решений» и проявляется класс.
+        </p>
+
+        <figure>
+          <img src="images/game_llb.jpg" alt="Игровой момент турнира ЛЛБ" />
+          <figcaption>📸 Фото: игровой момент турнира ЛЛБ</figcaption>
+        </figure>
+
+        <h2>Три дисциплины — один стиль</h2>
+        <p>
+          Русская пирамида, пул и снукер редко соседствуют в карьере одного игрока. Они отличаются столом, динамикой,
+          логикой серий и ценой ошибки. Но при внимательном взгляде становятся ясны общие принципы: контроль,
+          точность, позиционная игра и устойчивость к давлению.
+        </p>
+        <p>
+          Пирамида — про силу и тонкие выходы. Пул — про скорость решений и «немедленное наказание» за промах.
+          Снукер — про терпение и стратегию, где иногда лучшая атака — это безопасная позиция и неудобство для соперника.
+          Для Ивана Фесенко это не три разные игры, а три варианта одного языка — языка дисциплины.
+        </p>
+
+        <figure>
+          <img src="images/tournaments_all.jpg" alt="Фесенко Иван на турнирах по пирамиде, пулу и снукеру" />
+          <figcaption>📸 Фото: Фесенко Иван на турнирах по пирамиде, пулу и снукеру</figcaption>
+        </figure>
+
+        <div class="twoCol">
+          <figure>
+            <img src="images/epf_backdrop.jpg" alt="Снимок с турнира на фоне EPF" />
+            <figcaption>📸 Фото: Фесенко Иван на турнире (EPF)</figcaption>
+          </figure>
+          <figure>
+            <img src="images/fbs_dnipr_banner.jpg" alt="Снимок на фоне Федерации бильярдного спорта" />
+            <figcaption>📸 Фото: Фесенко Иван на турнире (ФБС Дніпро)</figcaption>
+          </figure>
+        </div>
+
+        <h2>Турнир — это не стол. Это давление</h2>
+        <p>
+          В клубной игре можно «отпустить руку»: ошибся — перезабил, не понравилось — пересобрал серию. Турнир лишает этой роскоши.
+          Есть регламент, ожидание, зрители, судейские решения, тайминг и табло. Появляется внутренний шёпот:
+          «А если сейчас промах?». И именно здесь рождается разница между красивой игрой и победным результатом.
+        </p>
+
+        <blockquote>
+          <p>
+            Турнирная устойчивость обычно строится на повторяемости: одинаковая подготовка, понятный ритуал, ясный план и принятие риска.
+            Когда процесс выстроен, эмоции не диктуют решение.
+          </p>
+        </blockquote>
+
+        <figure>
+          <img src="images/bracket_playoff.jpg" alt="Турнирная сетка и выход в плей-офф" />
+          <figcaption>📸 Фото: турнирная сетка и выход в плей‑офф</figcaption>
+        </figure>
+
+        <h2>Победы, которые остаются в кадре</h2>
+        <p>
+          Спортивная биография складывается из моментов, которые что‑то закрепляют: подтверждают уровень,
+          добавляют уверенности, меняют статус в среде. Победный день — это не всегда идеальная игра. Иногда это умение
+          вытащить сложный матч, пережить «ямы» и при этом сохранить план.
+        </p>
+
+        <figure>
+          <img src="images/llb_2015_win.jpg" alt="Иван Фесенко после одной из летних побед ЛЛБ 2015" />
+          <figcaption>📸 Фото: Иван Фесенко после одной из летних побед ЛЛБ 2015</figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/report_win.jpg" alt="Репортаж о победе" />
+          <figcaption>📸 Фото: репортаж о победе</figcaption>
+        </figure>
+
+        <h2>Телевизионный стол: другая сцена</h2>
+        <p>
+          ТВ‑стол всегда делает матч чуть громче: свет, камера, внимание, другая геометрия пространства.
+          Там слышно, как щёлкает мел, и видно, как игрок «держит лицо» после промаха. Для спортсмена это проверка —
+          не только техническая, но и психологическая.
+        </p>
+
+        <figure>
+          <img src="images/tv_table.jpg" alt="Телевизионный стол, Кубок Украины" />
+          <figcaption>📸 Фото: телевизионный стол, Кубок Украины</figcaption>
+        </figure>
+
+        <h2>Интервью: дисциплина как привычка</h2>
+        <p>
+          В интервью чаще всего нет «магических секретов». Есть простая формула: начал играть, захотел лучше,
+          нашёл школу и тренировки, стал чаще участвовать в турнирах. Со временем дисциплина перестаёт быть усилием
+          и превращается в привычку: думать на несколько шагов вперёд, строить позицию, выбирать не самый красивый,
+          а самый надёжный вариант.
+        </p>
+
+        <hr />
+
+        <h2>Финальный акцент</h2>
+        <p>
+          История Ивана Фесенко — про то, как спортивная устойчивость строится из маленьких, но регулярных вещей:
+          привычки держать процесс, уважения к дисциплине и способности принимать решения под давлением.
+          В бильярде выигрывают не только ударом — выигрывают тем, что ему предшествует.
+        </p>
+
+        <section id="fesenko-ivan-bio" class="bio-section" style="max-width: 980px; margin: 48px auto; padding: 0 16px;">
+          <h2 style="margin: 0 0 12px; font-size: 28px; line-height: 1.2;">
+            ФЕСЕНКО ИВАН
+          </h2>
+
+          <p style="margin: 0 0 16px; font-size: 16px; line-height: 1.6;">
+            Профессиональный игрок в бильярд (пирамида, пул, снукер)<br>
+            г. Днепр, Украина
+          </p>
+
+          <hr style="border: 0; border-top: 1px solid #e6e6e6; margin: 28px 0;">
+
+          <h3 style="margin: 0 0 12px; font-size: 20px; line-height: 1.3;">Ключевые достижения</h3>
+          <ul style="margin: 0 0 20px; padding-left: 18px; line-height: 1.7;">
+            <li>1-е места в итоговых годовых рейтингах ЛЛБ по пирамиде и пулу (2015)</li>
+            <li>10 рейтинговых побед в турнирах ЛЛБ (2013–2015)</li>
+            <li>2-е место на Dnipro MASTERS (2017)</li>
+            <li>2 рейтинговых титула по снукеру (2021)</li>
+            <li>Победитель турниров в парном разряде по пирамиде и снукеру (2015, 2021)</li>
+            <li>Двукратный бронзовый призёр чемпионата Днепропетровской области по пулу (2021, 2024)</li>
+            <li>Максимальная серия турнира — 13 шаров (Кубок Украины, пирамида с продолжением, 2025)</li>
+          </ul>
+
+          <hr style="border: 0; border-top: 1px solid #e6e6e6; margin: 28px 0;">
+
+          <h3 style="margin: 0 0 12px; font-size: 20px; line-height: 1.3;">Путь в бильярде</h3>
+          <p style="margin: 0 0 14px; line-height: 1.7;">
+            Иван Фесенко пришёл в бильярд уже в зрелом возрасте, однако благодаря системной работе, дисциплине и сильному характеру
+            сумел выйти на высокий профессиональный уровень.
+          </p>
+          <p style="margin: 0 0 20px; line-height: 1.7;">
+            Он часто выступал на телевизионных столах, играя напряжённые матчи с мировыми мастерами пирамиды, такими как
+            МСМК Константин Кулик, МСМК Евгений Талов, а также мастерами спорта Владислав Деревянко, Андрей Булава и другими
+            выдающимися профессионалами.
+          </p>
+
+          <hr style="border: 0; border-top: 1px solid #e6e6e6; margin: 28px 0;">
+
+          <h3 style="margin: 0 0 12px; font-size: 20px; line-height: 1.3;">Сезоны 2012–2014</h3>
+          <p style="margin: 0 0 14px; line-height: 1.7;">
+            На протяжении этих сезонов Фесенко выступал на нескольких десятках турниров. Наивысшими результатами стали неоднократные
+            попадания в восьмёрку сильнейших, что заложило фундамент будущих успехов.
+          </p>
+          <p style="margin: 0 0 14px; line-height: 1.7;">
+            Первая профессиональная победа пришла 11 августа 2013 года — на рейтинговом турнире ЛЛБ Иван завоевал дебютный титул
+            в упорной борьбе.
+          </p>
+          <p style="margin: 0 0 14px; line-height: 1.7;">
+            Следующий крупный успех — декабрь 2013 года, итоговый турнир среди 30 участников. Фесенко выиграл 7 матчей, из которых
+            5 завершились контровой партией, а в финале обыграл КМС Сергея Гольева со счётом 3:2.
+          </p>
+          <p style="margin: 0 0 20px; line-height: 1.7;">
+            Третья рейтинговая победа состоялась в сентябре 2014 года — в финале Иван уверенно обыграл чемпиона Европы 2011 года,
+            МСМК Евгения Талова (3:1).
+          </p>
+
+          <hr style="border: 0; border-top: 1px solid #e6e6e6; margin: 28px 0;">
+
+          <h3 style="margin: 0 0 12px; font-size: 20px; line-height: 1.3;">2015 — доминантный сезон</h3>
+          <p style="margin: 0 0 20px; line-height: 1.7;">
+            2015 год стал переломным в карьере Фесенко. Уже в феврале он выиграл три турнира в разных дисциплинах — пул и русская
+            пирамида (01, 22 и 28 февраля 2015 года), показав высокий уровень универсальности и с начала сезона захватив лидерство
+            в рейтингах как по пирамиде, так и по пулу.
+          </p>
+
+          <hr style="border: 0; border-top: 1px solid #e6e6e6; margin: 28px 0;">
+
+          <h3 style="margin: 0 0 12px; font-size: 20px; line-height: 1.3;">Четыре победы подряд. Лето 2015 года</h3>
+          <p style="margin: 0 0 14px; line-height: 1.7;">
+            Летом 2015 года Иван оформил серию из четырёх подряд выигранных турниров ЛЛБ, что стало ключевым фактором его итогового
+            лидерства в рейтингах сезона.
+          </p>
+
+          <h4 style="margin: 16px 0 8px; font-size: 16px;">ЛЛБ 2015 — 27 июня 2015 года. Турнир характера</h4>
+          <p style="margin: 0 0 14px; line-height: 1.7;">
+            Турнир начался с поражения в первом круге от многократного чемпиона Украины, МСМК Константина Кулика. Однако Фесенко
+            сумел полностью перестроить игру.
+          </p>
+          <p style="margin: 0 0 8px; line-height: 1.7;">Он выиграл четыре матча подряд в нижней сетке, вышел в плей-офф и:</p>
+          <ul style="margin: 0 0 14px; padding-left: 18px; line-height: 1.7;">
+            <li>в полуфинале обыграл Чемпиона Европы 2013 года и серебряного призёра Minsk Open 2014 Владислава Деревянко (3:2)</li>
+            <li>в финале уверенно победил КМС Станислава Хоруженко (3:0)</li>
+          </ul>
+
+          <p style="margin: 0 0 20px; line-height: 1.7;">
+            Эта победа стала символом всего сезона и закрепила за Иваном репутацию игрока, способного переламывать ход турнира даже
+            после поражения на старте.
+          </p>
+
+          <hr style="border: 0; border-top: 1px solid #e6e6e6; margin: 28px 0;">
+
+          <h3 style="margin: 0 0 12px; font-size: 20px; line-height: 1.3;">Снукер: новый этап (2016–2024)</h3>
+          <p style="margin: 0 0 14px; line-height: 1.7;">
+            Начиная с сезона 2016, Фесенко Иван сосредоточился преимущественно на снукере. На протяжении 10 лет он стабильно входил
+            в топ-3 рейтинга Днепропетровской области.
+          </p>
+          <p style="margin: 0 0 14px; line-height: 1.7;">
+            В 2017 году Иван дошёл до финала Dnipro Masters, уступив лишь чемпиону Европы Антону Казакову, в дальнейшем выступавшему
+            в мэйн-туре мирового снукера.
+          </p>
+          <p style="margin: 0 0 8px; line-height: 1.7;">
+            В 2021 году после серии полуфиналов Фесенко одержал первые победы в снукерных турнирах:
+          </p>
+          <ul style="margin: 0 0 14px; padding-left: 18px; line-height: 1.7;">
+            <li>два титула в одиночном разряде</li>
+            <li>один титул в парном разряде вместе с тренером Сергеем Кириченко</li>
+          </ul>
+          <p style="margin: 0 0 20px; color: #555;">
+            (ранее они также побеждали в парном турнире по пирамиде в 2015 году)
+          </p>
+
+          <hr style="border: 0; border-top: 1px solid #e6e6e6; margin: 28px 0;">
+
+          <h3 style="margin: 0 0 12px; font-size: 20px; line-height: 1.3;">Телевизионное признание</h3>
+          <figure>
+            <img src="images/suspilne_interview.jpg" alt="Кадр из интервью телеканалу Суспільне" />
+            <figcaption>📸 Фото: кадр из интервью телеканалу «Суспільне»</figcaption>
+          </figure>
+          <p style="margin: 0 0 16px; line-height: 1.7;">
+            Во время Кубка Украины по пирамиде 2025 года Иван Фесенко стал героем сюжета телеканала «Суспільне», где показал
+            максимальную серию турнира — 13 шаров.
+          </p>
+
+
+        </section>
+
+        <p class="credits">
+          Примечание: текст сделан в журнальном стиле и может быть легко адаптирован под новость, пресс‑релиз,
+          страницу спортсмена или публикацию в соцсетях.
+        </p>
+      </article>
+
+      <aside>
+        <section class="side">
+          <h3>Карточка спортсмена</h3>
+          <div class="kv">
+            <div class="k">Дисциплины</div>
+            <div class="v">Русская пирамида • Пул • Снукер</div>
+          </div>
+          <div class="kv">
+            <div class="k">Тема материала</div>
+            <div class="v">Турнирная устойчивость, плей‑офф, медийные эпизоды</div>
+          </div>
+          <div class="kv">
+            <div class="k">Визуальные блоки</div>
+            <div class="v">Игровой момент • Сетка • Победа • ТВ‑стол • Интервью</div>
+          </div>
+        </section>
+
+        <section class="side">
+          <h3>Теги</h3>
+          <div class="tags">
+            <span class="tag">ЛЛБ</span>
+            <span class="tag">Пирамида</span>
+            <span class="tag">Пул</span>
+            <span class="tag">Снукер</span>
+            <span class="tag">Плей‑офф</span>
+            <span class="tag">Кубок Украины</span>
+            <span class="tag">Интервью</span>
+            <span class="tag">Репортаж</span>
+          </div>
+        </section>
+
+        <section class="side">
+          <h3>Как использовать</h3>
+          <p class="note">
+            Откройте <b>index.html</b> в браузере. Для публикации на сайте загрузите папку целиком (HTML + images),
+            сохранив структуру.
+          </p>
+        </section>
+      </aside>
+    </main>
+  </div>
+</body>
+</html>
